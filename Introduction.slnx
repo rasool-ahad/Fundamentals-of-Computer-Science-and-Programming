@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Introduction/Introduction.vcxproj" Id="690a958d-566d-44e3-8bf1-d78a37eeab09" />
+  <Project Path="Session5/Session5.vcxproj" Id="894d218b-7ebf-458d-87d5-c54044be759d" />
+  <Project Path="Session6/Session6.vcxproj" Id="a0b85c99-4346-47cb-817e-915d52cb196e" />
+</Solution>
